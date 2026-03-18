@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+@theme {
+  /* Primary */
+  --color-primary: #ff9600;
+  --color-primary-dark: #e68600;
+  --color-primary-light: #fff3e0;
+
+  /* Cafe (Brown) */
+  --color-cafe: #a0522d;
+  --color-cafe-dark: #8b4513;
+  --color-cafe-light: #faebd7;
+
+  /* Secondary (Info/Blue) */
+  --color-secondary: #1cb0f6;
+  --color-secondary-dark: #1899d6;
+  --color-secondary-light: #ddf4ff;
+
+  /* Brand (Deep Blue & Pale Blue) */
+  --color-brand-dark: #1a3b43;
+  --color-brand-light: #eaf4f6;
+
+  /* Semantic */
+  --color-success: #58cc02;
+  --color-success-dark: #4cad02;
+  --color-success-light: #e5f9e5;
+  --color-danger: #ff4b4b;
+  --color-danger-dark: #cc3c3c;
+  --color-danger-light: #ffe5e5;
+  --color-warning: #ffc800;
+  --color-warning-light: #fff8e0;
+
+  /* Neutrals */
+  --color-bg-page: #f7f7f7;
+  --color-bg-card: #ffffff;
+  --color-border: #e5e5e5;
+  --color-text-primary: #3c3c3c;
+  --color-text-secondary: #afafaf;
+  --color-text-label: #777777;
+
+  /* Quadrant Tints */
+  --color-quadrant-do: #ffe5e5;
+  --color-quadrant-schedule: #e5f9e5;
+  --color-quadrant-minimize: #e5f0ff;
+  --color-quadrant-eliminate: #fff8e0;
+
+  /* Shadows */
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-card-hover: 0 4px 16px rgba(0, 0, 0, 0.1);
+  --shadow-button-3d: 0 4px 0 var(--color-primary-dark);
+
+  /* Radius */
+  --radius-card: 1rem; /* 16px — rounded-2xl */
+  --radius-card-lg: 1.5rem; /* 24px — rounded-3xl */
+  --radius-pill: 9999px; /* rounded-full */
+  --radius-button: 9999px; /* rounded-full */
+
+  /* Font Families */
+  --font-heading: var(--font-nunito), "Quicksand", "Fredoka", sans-serif;
+  --font-body: var(--font-nunito), "Quicksand", sans-serif;
+}
+
+body {
+  background-color: var(--color-bg-page);
+  color: var(--color-text-primary);
+  font-family: var(--font-body);
+}
+
+.app-layout {
+  display: grid;
+  grid-template-columns: 200px 1fr 280px;
+  min-height: 100vh;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--color-border);
+  border-radius: var(--radius-pill);
+  border: 3px solid var(--color-bg-page);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--color-text-secondary);
+}
+
+::-webkit-scrollbar-thumb:active {
+  background-color: var(--color-primary);
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: var(--color-border);
+  border-radius: var(--radius-pill);
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: var(--color-text-secondary);
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:active {
+  background-color: var(--color-primary);
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
